@@ -65,7 +65,6 @@ void write_output(const char *filename, int *numbers, int count) {
         printf("Error: Cannot open %s for writing\n", filename);
         return;
     }
-    fprintf(f, "%d\n", count);
     for (int i = 0; i < count; i++) {
         fprintf(f, "%d%s", numbers[i], (i + 1 == count) ? "\n" : " ");
     }
